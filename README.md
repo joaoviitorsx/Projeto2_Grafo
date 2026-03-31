@@ -47,4 +47,4 @@ Como o professor exigiu explicitamente a estrutura do projeto e o `main.py` como
 
 ## Apresentação em Vídeo
 
-[Assista à apresentação do projeto aqui]()
+[Assista à apresentação do projeto aqui](https://youtu.be/gAccLpTc2g8)
